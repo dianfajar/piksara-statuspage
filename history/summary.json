@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/piksara.com.ico",
     "slug": "piksara",
     "status": "down",
-    "uptime": "77.35%",
+    "uptime": "77.21%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "77.35%",
+    "uptimeYear": "77.21%",
     "time": 1711,
     "timeDay": 0,
     "timeWeek": 0,
@@ -18,7 +18,7 @@
     "dailyMinutesDown": {
       "2026-09-14": 307,
       "2026-09-13": 553,
-      "2026-12-09": 541,
+      "2026-12-09": 915,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -57,17 +57,17 @@
     "url": "https://dianfajar.com",
     "icon": "https://icons.duckduckgo.com/ip3/dianfajar.com.ico",
     "slug": "dianfajar-com",
-    "status": "up",
+    "status": "down",
     "uptime": "96.48%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.68%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "98.40%",
     "uptimeMonth": "83.70%",
     "uptimeYear": "96.48%",
-    "time": 1879,
-    "timeDay": 12592,
-    "timeWeek": 8963,
-    "timeMonth": 4853,
-    "timeYear": 1879,
+    "time": 1868,
+    "timeDay": 6429,
+    "timeWeek": 7997,
+    "timeMonth": 4695,
+    "timeYear": 1868,
     "dailyMinutesDown": {
       "2026-11-23": 379,
       "2026-11-22": 1440,
@@ -76,7 +76,8 @@
       "2026-11-19": 1205,
       "2026-11-24": 152,
       "2026-12-02": 1077,
-      "2026-12-01": 8
+      "2026-12-01": 8,
+      "2026-12-09": 0
     }
   }
 ]
